@@ -121,6 +121,11 @@ def build(key):
     s = B.rewrite_urls(s, cz_path, en_path)
     s = B.translate_html(s, key)
     lang_href = (posixpath.relpath(cz_path, en_path) + '/').replace('//', '/')
+    # tlačítko v hlavičce: „Contact“ (rozhodnutí pro anglickou verzi); jinde „Zapojte se“ = „Get involved“
+    ni = s.find('<nav id="hlavni-navigace"'); nj = s.find('</nav>', ni)
+    nav = s[ni:nj]; li = nav.rfind('>Get involved</a>')
+    if li > 0:
+        s = s[:ni] + nav[:li] + '>Contact</a>' + nav[li + len('>Get involved</a>'):] + s[nj:]
     s = s.replace('<!--LANG-->', f'<a href="{lang_href}" lang="cs" hreflang="cs" aria-label="Česká verze" style="{B.LANG_LINK_STYLE}">CZ</a>')
     return s
 

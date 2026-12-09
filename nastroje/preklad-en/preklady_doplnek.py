@@ -120,19 +120,14 @@ T2 = {
     'Příběhy nám odjakživa pomáhají porozumět světu, prožívat ho očima druhých a představovat si, jaký by mohl být. Měnící se svět proto přináší nové postavy, konflikty a prostředí. Jedním ze způsobů, jak tuto proměnu přirozeně zachytit – od nenápadného detailu až po hlavní děj – je klimatické vyprávění. Co přesně znamená a jak může obohatit váš příběh?':
         'Stories have always helped us understand the world, experience it through the eyes of others and imagine what it could be like. A changing world therefore brings new characters, conflicts and settings. One way of capturing this change naturally – from an inconspicuous detail to the main plot – is climate storytelling. What exactly does it mean, and how can it enrich your story?',
     'Ke stažení': 'Downloads',
-    'Náhled první strany příručky Príbehy a obrazy sveta, ktorý meníme': 'Cover of the handbook Príbehy a obrazy sveta, ktorý meníme',
     'PDF · SK · 27 stran': 'PDF · SK · 27 pages',
     'Slovenská příručka ERIS [Climate Stories], kterou sestavili Anna Tabášková, Ondřej Kazík a tým ERIS. Na příkladech hraných a animovaných filmů, seriálů, dokumentů i publicistiky ukazuje, jak klimatická témata zapracovat do příběhů a čím se lze inspirovat.':
         'A Slovak handbook by ERIS [Climate Stories], compiled by Anna Tabášková, Ondřej Kazík and the ERIS team. Using examples from fiction and animated films, series, documentaries and factual programmes, it shows how to work climate themes into stories and where to look for inspiration.',
     'Stáhnout PDF ↓': 'Download PDF ↓',
-    'Náhled první strany brožury Příběhy změny': 'Cover of the booklet Příběhy změny (Stories of Change)',
     'PDF · CZ · 13 stran': 'PDF · CZ · 13 pages',
     'První česká brožura o klimatickém vyprávění vznikla ve spolupráci Planet A Collective a Culture for Future. Autorky Anna Tabášková a Josefína Nedvědová zde představují tipy, jak otevírat diskusi o změně klimatu způsobem, jakým to grafy, statistiky a neosobní čísla neumí – prostřednictvím příběhů.':
         'The first Czech booklet on climate storytelling was created by Planet A Collective and Culture for Future. Its authors, Anna Tabášková and Josefína Nedvědová, offer tips on how to open up a conversation about climate change in a way that graphs, statistics and impersonal numbers cannot – through stories.',
-    'Náhled první strany průvodce Příběhy změny: Průvodce klimatickým vyprávěním v divadle': 'Cover of the guide Příběhy změny: Climate storytelling in theatre',
     'PDF · CZ · 10 stran': 'PDF · CZ · 10 pages',
-    'Příběhy změny: Průvodce klimatickým vyprávěním v audiovizi': 'Příběhy změny (Stories of Change): A guide to climate storytelling in audiovisual media',
-    'Příběhy změny: Průvodce klimatickým vyprávěním v divadle': 'Příběhy změny (Stories of Change): A guide to climate storytelling in theatre',
     'Druhá publikace Culture for Future, připravená ve spolupráci s Katedrou divadelních studií FF MUNI. Průvodce je zaměřený na divadlo, ale v mnohém je inspirativní i pro filmový průmysl.':
         'The second publication by Culture for Future, prepared in cooperation with the Department of Theatre Studies, Faculty of Arts, Masaryk University. The guide focuses on theatre, but much of it is inspiring for the film industry too.',
     'Náhled první strany dokumentu The Climate Stories We Need': 'Cover of The Climate Stories We Need',
@@ -330,4 +325,16 @@ T2 = {
     'Zajištění revizního technika': 'Arranging an electrical inspector',
     '. Ceny jsou orientační a bez DPH, ověřte si je u distributora. Souvisí s bodem 2.1 Principů udržitelného natáčení:':
         '. Prices are indicative and exclude VAT; please check them with the operator. Related to point 2.1 of the Principles of Sustainable Filmmaking:',
+
+    # materiály ke stažení (Storytelling): anglický název + původní jazyk v závorce
+    'Príbehy a obrazy sveta, ktorý meníme: Príručka climate storytellingu pre tvorcovstvo v audiovízii':
+        'Stories and Images of the World We Are Changing: A Climate Storytelling Handbook for Audiovisual Creators (in Slovak)',
+    'Příběhy změny: Průvodce klimatickým vyprávěním v audiovizi': 'Stories of Change: A Guide to Climate Storytelling in Audiovisual Media (in Czech)',
+    'Příběhy změny: Průvodce klimatickým vyprávěním v divadle': 'Stories of Change: A Guide to Climate Storytelling in Theatre (in Czech)',
+    'The Climate Stories We Need: From Apocalypse to Regenerative Futures': 'The Climate Stories We Need: From Apocalypse to Regenerative Futures (in English)',
+    'Sustainability guide for screenwriting professionals': 'Sustainability guide for screenwriting professionals (in English)',
+    'Green Storytelling Checklist': 'Green Storytelling Checklist (in German)',
+    'Náhled první strany příručky Príbehy a obrazy sveta, ktorý meníme': 'Cover of the handbook Stories and Images of the World We Are Changing',
+    'Náhled první strany brožury Příběhy změny': 'Cover of the booklet Stories of Change (audiovisual media)',
+    'Náhled první strany průvodce Příběhy změny: Průvodce klimatickým vyprávěním v divadle': 'Cover of the guide Stories of Change (theatre)',
 }
