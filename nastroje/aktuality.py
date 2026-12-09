@@ -3,6 +3,7 @@
 
 - docs/index.html             sekce „Co je nového“: N nejnovějších (N = na_uvodni_strance)
 - docs/o-platforme/index.html  sekce „Co se událo“: všechny aktuality
+- docs/en/index.html a docs/en/about/index.html: totéž v angličtině (texty z pole „en“ u každé aktuality)
 
 Aktuality se vkládají mezi značky <!-- AKTUALITY:START --> a <!-- AKTUALITY:END -->.
 Obsah mezi nimi se při každém spuštění přepíše, proto ho needitujte ručně.
@@ -23,6 +24,8 @@ PAGES = [
     # soubor, cesta k assets, kolik aktualit (None = všechny)
     ('docs/index.html', '', 'uvod'),
     ('docs/o-platforme/index.html', '../', 'archiv'),
+    ('docs/en/index.html', '../', 'uvod'),
+    ('docs/en/about/index.html', '../../', 'archiv'),
 ]
 START, END = '<!-- AKTUALITY:START -->', '<!-- AKTUALITY:END -->'
 FALLBACK_IMAGE = {'soubor': 'puav-logo.png', 'popis': '', 'styl': 'logo', 'pozadi': 'rgb(255, 255, 255)'}
@@ -71,13 +74,13 @@ def image_size(path):
     raise ValueError(f'Neznámý formát obrázku: {path}')
 
 
-def thumb(o, pre):
+def thumb(o, pre, en=False):
     path = os.path.join(IMG_DIR, o['soubor'])
     if not os.path.exists(path):
         sys.exit(f'Chybí obrázek docs/assets/img/{o["soubor"]}')
     w, h = image_size(path)
     src = f'{pre}assets/img/{o["soubor"]}'
-    alt = html.escape(o.get('popis', ''))
+    alt = html.escape(o.get('popis_en', o.get('popis', '')) if en else o.get('popis', ''))
     img = f'<img src="{src}" width="{w}" height="{h}" loading="lazy" decoding="async" alt="{alt}" '
     style = o.get('styl', 'foto')
     if style == 'foto':
@@ -93,7 +96,25 @@ def thumb(o, pre):
     sys.exit(f'Neznámý styl obrázku „{style}“ (povoleno: foto, logo, dokument)')
 
 
-def article(a, pre, kind):
+def localize(a, en):
+    """Pro anglické stránky vezme texty z pole „en“ (datum_text, stitek, nadpis, text, odkaz, popis)."""
+    if not en:
+        return a
+    e = a.get('en')
+    if not e:
+        print(f'Upozornění: aktualita „{a["nadpis"]}“ nemá anglickou verzi (pole „en“), použije se čeština.')
+        return a
+    b = dict(a, datum_text=e['datum_text'], stitek=e['stitek'], nadpis=e['nadpis'], text=e['text'])
+    if a.get('odkaz'):
+        b['odkaz'] = dict(a['odkaz'], text=e.get('odkaz', a['odkaz']['text']))
+    if a.get('obrazek'):
+        b['obrazek'] = dict(a['obrazek'], popis_en=e.get('popis', a['obrazek'].get('popis', '')))
+    return b
+
+
+def article(a, pre, kind, en=False):
+    a = localize(a, en)
+    E = (lambda t: html.escape(t, quote=False)) if en else esc
     link = ''
     if a.get('odkaz'):
         url = a['odkaz']['url']
@@ -102,14 +123,14 @@ def article(a, pre, kind):
         ext = ' target="_blank" rel="noopener"' if url.startswith('http') else ''
         link = f' <a href="{html.escape(url)}"{ext} style="font-weight: 700;">{html.escape(a["odkaz"]["text"], quote=False)}</a>'
     return f'''        <article class="news-item{' news-item--archiv' if kind == 'archiv' else ''}">
-          {thumb(a.get("obrazek") or FALLBACK_IMAGE, pre)}
+          {thumb(a.get("obrazek") or FALLBACK_IMAGE, pre, en)}
           <div style="padding: 16px 18px;">
             <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 8px;">
-              <time datetime="{a["datum"]}" style="font-size: 14px; font-weight: 700; color: rgb(17, 17, 17);">{esc(a["datum_text"])}</time>
-              <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; background: rgb(251, 170, 26); color: rgb(17, 17, 17); padding: 3px 8px;">{esc(a["stitek"])}</span>
+              <time datetime="{a["datum"]}" style="font-size: 14px; font-weight: 700; color: rgb(17, 17, 17);">{E(a["datum_text"])}</time>
+              <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; background: rgb(251, 170, 26); color: rgb(17, 17, 17); padding: 3px 8px;">{E(a["stitek"])}</span>
             </div>
-            <h3 style="font-size: 18px; font-weight: 700; line-height: 1.35; margin-bottom: 8px;">{esc(a["nadpis"])}</h3>
-            <p style="font-size: 16px; line-height: 1.65; color: rgb(63, 63, 63);">{esc(a["text"])}{link}</p>
+            <h3 style="font-size: 18px; font-weight: 700; line-height: 1.35; margin-bottom: 8px;">{E(a["nadpis"])}</h3>
+            <p style="font-size: 16px; line-height: 1.65; color: rgb(63, 63, 63);">{E(a["text"])}{link}</p>
           </div>
         </article>'''
 
@@ -128,7 +149,7 @@ def main():
         if i < 0 or j < 0:
             sys.exit(f'V {rel} chybí značky {START} / {END}')
         chosen = items[:data.get('na_uvodni_strance', 3)] if kind == 'uvod' else items
-        block = START + '\n' + '\n'.join(article(a, pre, kind) for a in chosen) + '\n        ' + END
+        block = START + '\n' + '\n'.join(article(a, pre, kind, rel.startswith('docs/en/')) for a in chosen) + '\n        ' + END
         s = s[:i] + block + s[j + len(END):]
         open(path, 'w', encoding='utf-8').write(s)
         print(f'{rel}: {len(chosen)} aktualit')

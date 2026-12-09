@@ -8,10 +8,12 @@
   var EN = document.documentElement.lang === 'en';
   var TXT = EN ? {
     menu: 'Menu', close: 'Close', copy: 'Copy e-mail', copied: 'Copied',
+    esejOpen: 'Read the expert commentary', esejClose: 'Hide commentary',
     name: 'Name', email: 'E-mail', org: 'Organisation', topic: 'Topic',
     sent: 'We have opened your e-mail client with a pre-filled message to vlcek@puav.cz — just send it. If nothing opened, please write to us directly.'
   } : {
     menu: 'Menu', close: 'Zavřít', copy: 'Kopírovat e-mail', copied: 'Zkopírováno',
+    esejOpen: 'Číst odborný komentář', esejClose: 'Skrýt komentář',
     name: 'Jméno', email: 'E-mail', org: 'Organizace', topic: 'Téma',
     sent: 'Otevřeli jsme váš e-mailový klient s\u00a0předplněnou zprávou pro vlcek@puav.cz — stačí ji odeslat. Pokud se nic neotevřelo, napište nám prosím přímo.'
   };
@@ -72,7 +74,7 @@
       esejBtn.setAttribute('aria-expanded', open ? 'false' : 'true');
       var lbl = document.getElementById('btn-esej-label');
       var plus = document.getElementById('btn-esej-plus');
-      if (lbl) lbl.textContent = open ? 'Číst odborný komentář' : 'Skrýt komentář';
+      if (lbl) lbl.textContent = open ? TXT.esejOpen : TXT.esejClose;
       if (plus) plus.style.transform = open ? 'none' : 'rotate(45deg)';
     });
   }

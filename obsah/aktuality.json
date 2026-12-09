@@ -17,6 +17,14 @@
         "popis": "Panelová diskuse o udržitelném využívání elektřiny na Serial Killer TV Days",
         "styl": "foto",
         "pozice": "50% 50%"
+      },
+      "en": {
+        "datum_text": "23–28 September 2026",
+        "stitek": "Invitation",
+        "nadpis": "Serial Killer 2026 and the TV Days industry programme",
+        "text": "The ninth edition of the international TV series festival in Brno will feature premieres of European productions and TV Days expert panels. It was at this festival in 2024 that the Memorandum establishing PUAV was signed.",
+        "odkaz": "serialkiller.tv ↗",
+        "popis": "Panel discussion on sustainable electricity use at Serial Killer TV Days"
       }
     },
     {
@@ -34,6 +42,14 @@
         "popis": "FAMU",
         "styl": "logo",
         "pozadi": "rgb(225, 34, 49)"
+      },
+      "en": {
+        "datum_text": "15 June 2026",
+        "stitek": "Education",
+        "nadpis": "FAMU launches courses on sustainability in audiovisual production",
+        "text": "Free courses focusing on film production, data and reporting, and environmental communication. Participants gain an internationally recognised micro-credential.",
+        "odkaz": "More ↗",
+        "popis": "FAMU"
       }
     },
     {
@@ -46,6 +62,13 @@
         "soubor": "aktualita-principy-obalka.jpg",
         "popis": "Titulní strana Principů udržitelného natáčení",
         "styl": "dokument"
+      },
+      "en": {
+        "datum_text": "20 March 2026",
+        "stitek": "Principles",
+        "nadpis": "Unified reporting on the Principles introduced across members",
+        "text": "Television and independent productions now report on their compliance with the Principles using a single methodology and a common Final Report structure.",
+        "popis": "Cover of the Principles of Sustainable Filmmaking"
       }
     },
     {
@@ -63,6 +86,14 @@
         "popis": "Účastníci panelu Udržitelné natáčení od scénáře po distribuci na Letní filmové škole",
         "styl": "foto",
         "pozice": "50% 50%"
+      },
+      "en": {
+        "datum_text": "26 July 2026",
+        "stitek": "Discussion",
+        "nadpis": "Sustainable filmmaking from screenplay to distribution",
+        "text": "At the 52nd Summer Film School in Uherské Hradiště, we organised a panel on how to reduce the environmental impact of audiovisual production, from writing the screenplay to distribution. The speakers were Hana de Goeij (TV Nova), Kateřina Kovářová (Czech Television), Vít Schmarc (FAMU), Jan Hubáček (Gnomon Production) and screenwriter Josef Kokta; the panel was moderated by Miroslav Vlček.",
+        "odkaz": "Recording ↗",
+        "popis": "Participants of the panel Sustainable filmmaking from screenplay to distribution at the Summer Film School"
       }
     },
     {
@@ -80,6 +111,14 @@
         "popis": "Záběr ze záznamu přednášky PUAV v České televizi",
         "styl": "foto",
         "pozice": "70% 50%"
+      },
+      "en": {
+        "datum_text": "1 June 2026",
+        "stitek": "Lecture",
+        "nadpis": "More sustainable film production is possible",
+        "text": "At Czech Television, we presented the Principles of Sustainable Filmmaking to producers, including their practical limits and possible solutions. The recording of the lecture summarises the current state of sustainable filmmaking in the Czech Republic and is freely available on the PUAV YouTube channel.",
+        "odkaz": "Recording ↗",
+        "popis": "Still from the recording of the PUAV lecture at Czech Television"
       }
     },
     {
@@ -91,6 +130,13 @@
       "odkaz": {
         "text": "Více ↗",
         "url": "https://osha.europa.eu/en/oshnews/workshop-osh-and-risk-assessment-audiovisual-production-oira"
+      },
+      "en": {
+        "datum_text": "4–5 February 2026",
+        "stitek": "International",
+        "nadpis": "European workshop on risk assessment in audiovisual production",
+        "text": "At the 48th Clermont-Ferrand Short Film Festival, PUAV took part in a workshop for producers on physical and psychosocial safety in filmmaking. The workshop was organised by the European social partners of the audiovisual sector.",
+        "odkaz": "More ↗"
       }
     },
     {
@@ -104,6 +150,13 @@
         "popis": "Workshop o udržitelnosti v industry programu Finále Plzeň",
         "styl": "foto",
         "pozice": "50% 50%"
+      },
+      "en": {
+        "datum_text": "27 September 2025",
+        "stitek": "Workshop",
+        "nadpis": "Sustainability in the Finále Plzeň industry programme",
+        "text": "In the industry section of the Finále Plzeň festival, we led a workshop on sustainability in the development and production of audiovisual projects together with Zsófia Szemerédy of Leverage Point Entertainment. It was prepared in cooperation with MIDPOINT Institute.",
+        "popis": "Workshop on sustainability in the Finále Plzeň industry programme"
       }
     },
     {
@@ -121,6 +174,14 @@
         "popis": "Účastníci debaty o udržitelnosti na Letní filmové škole 2025",
         "styl": "foto",
         "pozice": "50% 25%"
+      },
+      "en": {
+        "datum_text": "27 July 2025",
+        "stitek": "Discussion",
+        "nadpis": "Sustainability as a journey",
+        "text": "In the Nová realita (New Reality) programme at the 51st Summer Film School in Uherské Hradiště, we presented the Czech Platform for Sustainable Audiovisual Production in a debate on sustainability moderated by Simona Babčáková.",
+        "odkaz": "Recording ↗",
+        "popis": "Participants in the debate on sustainability at the 2025 Summer Film School"
       }
     },
     {
@@ -138,6 +199,14 @@
         "popis": "Vystoupení PUAV v industry programu MFF Karlovy Vary",
         "styl": "foto",
         "pozice": "50% 20%"
+      },
+      "en": {
+        "datum_text": "6 July 2025",
+        "stitek": "Lecture",
+        "nadpis": "PUAV in the KVIFF industry programme",
+        "text": "At the Industry Days of the 59th Karlovy Vary International Film Festival, we presented the new alliance and the Principles of Sustainable Filmmaking with practical recommendations for productions.",
+        "odkaz": "Recording ↗",
+        "popis": "PUAV presentation in the industry programme of the Karlovy Vary IFF"
       }
     }
   ]

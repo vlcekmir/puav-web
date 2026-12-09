@@ -13,7 +13,7 @@ docs/                               ← samotný web (to se publikuje)
   kratkodobe-pripojeni-k-siti/      Návod: Krátkodobé připojení k elektrické síti
   storytelling/                     Storytelling
   o-platforme/                      O Platformě
-  en/, en/principles/, en/about/    anglická verze (zkrácená: úvod, Principy, O Platformě)
+  en/                               anglická verze (všech 7 stránek, generuje nastroje/preklad-en/build_en.py)
   404.html                          stránka „nenalezeno“
   ke-stazeni/                       PDF ke stažení
   assets/img/                       obrázky a loga
@@ -21,7 +21,9 @@ docs/                               ← samotný web (to se publikuje)
   assets/js/puav.js                 filtr Principů, rozbalovací komentář, kontaktní formulář
   sitemap.xml, robots.txt           pro vyhledávače
 obsah/aktuality.json                aktuality (zdroj pro „Co je nového“ a „Co se událo“)
-nastroje/aktuality.py               vloží aktuality do stránek
+nastroje/aktuality.py               vloží aktuality do stránek (CZ i EN)
+nastroje/preklad-en/                generátor anglické verze a překladové slovníky
+pracovni/                           pracovní verze, které se nepublikují (např. GDPR)
 nastroje/prevod-z-claude-design/    jednorázové skripty, kterými se web převedl z exportu Claude Design
 ```
 
