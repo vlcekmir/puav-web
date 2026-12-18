@@ -65,7 +65,7 @@ Jedna aktualita:
 ```
 
 - `datum` (RRRR-MM-DD) určuje pořadí; `datum_text` je to, co se zobrazí (může být i rozsah „23.–28. září 2026“).
-- `odkaz` je nepovinný. Odkaz v rámci webu se píše od lomítka, např. `/jak-natacet-udrzitelne/#principy`.
+- `odkaz` je nepovinný. Odkaz v rámci webu se píše od lomítka, např. `/jak-natacet-udrzitelne/#principy`. Odkaz se běžně přidá za text; má-li stát uprostřed věty, napište do textu značku `{odkaz}` (např. „Záznam je dostupný {odkaz}.“ a `"text": "zde"`).
 - `obrazek` je nepovinný (bez něj se ukáže logo PUAV). Soubor patří do `docs/assets/img/`. Styly:
   `foto` (vyplní okénko 3 : 2, na mobilu 16 : 9; `pozice` = výřez, např. `"50% 25%"` posune výřez nahoru), `logo` (na barevném pozadí `pozadi`), `dokument` (náhled stránky se stínem).
 

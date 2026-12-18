@@ -122,6 +122,11 @@ def article(a, pre, kind, en=False):
             url = (pre + url[1:]) or './'
         ext = ' target="_blank" rel="noopener"' if url.startswith('http') else ''
         link = f' <a href="{html.escape(url)}"{ext} style="font-weight: 700;">{html.escape(a["odkaz"]["text"], quote=False)}</a>'
+    body = E(a["text"])
+    if '{odkaz}' in body:  # odkaz uprostřed textu, např. „Záznam je dostupný {odkaz}.“
+        body = body.replace('{odkaz}', link.strip())
+    else:
+        body += link
     return f'''        <article class="news-item{' news-item--archiv' if kind == 'archiv' else ''}">
           {thumb(a.get("obrazek") or FALLBACK_IMAGE, pre, en)}
           <div style="padding: 16px 18px;">
@@ -130,7 +135,7 @@ def article(a, pre, kind, en=False):
               <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; background: rgb(251, 170, 26); color: rgb(17, 17, 17); padding: 3px 8px;">{E(a["stitek"])}</span>
             </div>
             <h3 style="font-size: 18px; font-weight: 700; line-height: 1.35; margin-bottom: 8px;">{E(a["nadpis"])}</h3>
-            <p style="font-size: 16px; line-height: 1.65; color: rgb(63, 63, 63);">{E(a["text"])}{link}</p>
+            <p style="font-size: 16px; line-height: 1.65; color: rgb(63, 63, 63);">{body}</p>
           </div>
         </article>'''
 

@@ -5,12 +5,12 @@
     {
       "datum": "2026-09-23",
       "datum_text": "23.–28. září 2026",
-      "stitek": "Pozvánka",
+      "stitek": "Přednáška",
       "nadpis": "Serial Killer 2026 a industry program TV Days",
-      "text": "Devátý ročník mezinárodního festivalu seriálů v Brně nabídne premiéry evropské tvorby i odborné panely TV Days. Právě na tomto festivalu bylo v roce 2024 podepsáno Memorandum o vzniku PUAV.",
+      "text": "V rámci devátého ročníku festivalu Serial Killer jsme se zaměřili na energie jako zdroj emisí, kde v českém prostředí lze nejefektivněji ušetřit emise a častokrát i prostředky. Záznam z našeho panelu je dostupný {odkaz}.",
       "odkaz": {
-        "text": "serialkiller.tv ↗",
-        "url": "https://serialkiller.tv/"
+        "text": "zde",
+        "url": "https://vimeo.com/1241224014/030280a54a?share=copy&fl=sv&fe=ci"
       },
       "obrazek": {
         "soubor": "aktualita-serial-killer.jpg",
@@ -20,10 +20,10 @@
       },
       "en": {
         "datum_text": "23–28 September 2026",
-        "stitek": "Invitation",
+        "stitek": "Lecture",
         "nadpis": "Serial Killer 2026 and the TV Days industry programme",
-        "text": "The ninth edition of the international TV series festival in Brno will feature premieres of European productions and TV Days expert panels. It was at this festival in 2024 that the Memorandum establishing PUAV was signed.",
-        "odkaz": "serialkiller.tv ↗",
+        "text": "At the ninth edition of the Serial Killer festival, we focused on energy as a source of emissions – the area where, in the Czech context, emissions and often costs too can be cut most effectively. A recording of our panel is available {odkaz}.",
+        "odkaz": "here",
         "popis": "Panel discussion on sustainable electricity use at Serial Killer TV Days"
       }
     },
