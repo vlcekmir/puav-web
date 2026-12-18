@@ -292,4 +292,5 @@ html { scroll-behavior: smooth; }
   .r12 { max-width: 240px; }
   .r13 { grid-template-columns: 1fr !important; gap: 14px !important; }
   .r14 { grid-template-columns: 84px 1fr !important; }
+  .r15 { object-position: 40% 50% !important; filter: brightness(0.45); } /* světlá fotka v hlavičce: na mobilu ztmavit, aby byl text čitelný */
 }
